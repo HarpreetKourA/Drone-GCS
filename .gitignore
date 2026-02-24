@@ -1,0 +1,26 @@
+# Build directories
+build*/
+out/
+bin/
+
+# Qt / QML
+*.qmlc
+*.jsc
+*.user
+*.user.*
+CMakeLists.txt.user
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# GStreamer / Dependencies
+gstreamer/
+deps/
